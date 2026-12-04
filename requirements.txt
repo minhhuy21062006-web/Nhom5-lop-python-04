@@ -1,0 +1,5 @@
+# Ứng dụng chạy bằng thư viện chuẩn của Python (tkinter, json, re, urllib...).
+# Tùy chọn: xuất hóa đơn PDF cần reportlab (Anaconda/Spyder thường đã có sẵn).
+reportlab>=4.0
+# Chỉ cần khi đóng gói file .exe:
+pyinstaller>=6.0

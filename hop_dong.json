@@ -1,0 +1,380 @@
+[
+  {
+    "ma": "CT0001",
+    "mssv": "23812954",
+    "ma_phong": "B1-203",
+    "ngay_bat_dau": "2026-05-21",
+    "ngay_ket_thuc": "2026-10-30",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0002",
+    "mssv": "24386926",
+    "ma_phong": "B1-201",
+    "ngay_bat_dau": "2026-04-01",
+    "ngay_ket_thuc": "2026-10-13",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0003",
+    "mssv": "22781797",
+    "ma_phong": "B1-301",
+    "ngay_bat_dau": "2026-06-21",
+    "ngay_ket_thuc": "2027-06-21",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0004",
+    "mssv": "24460246",
+    "ma_phong": "A1-203",
+    "ngay_bat_dau": "2026-07-28",
+    "ngay_ket_thuc": "2027-07-28",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0005",
+    "mssv": "24872008",
+    "ma_phong": "A1-301",
+    "ngay_bat_dau": "2026-06-29",
+    "ngay_ket_thuc": "2027-06-29",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0006",
+    "mssv": "24951578",
+    "ma_phong": "A1-101",
+    "ngay_bat_dau": "2026-09-01",
+    "ngay_ket_thuc": "2027-02-28",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0007",
+    "mssv": "24891576",
+    "ma_phong": "A1-201",
+    "ngay_bat_dau": "2026-08-15",
+    "ngay_ket_thuc": "2027-05-12",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0008",
+    "mssv": "22411366",
+    "ma_phong": "A1-301",
+    "ngay_bat_dau": "2026-05-30",
+    "ngay_ket_thuc": "2026-11-26",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0009",
+    "mssv": "23991092",
+    "ma_phong": "A1-301",
+    "ngay_bat_dau": "2026-05-20",
+    "ngay_ket_thuc": "2026-11-16",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0010",
+    "mssv": "23945548",
+    "ma_phong": "A1-203",
+    "ngay_bat_dau": "2026-09-21",
+    "ngay_ket_thuc": "2027-09-21",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0011",
+    "mssv": "23722914",
+    "ma_phong": "B1-102",
+    "ngay_bat_dau": "2026-09-03",
+    "ngay_ket_thuc": "2027-03-02",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0012",
+    "mssv": "22197642",
+    "ma_phong": "B1-201",
+    "ngay_bat_dau": "2026-06-19",
+    "ngay_ket_thuc": "2026-12-16",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0013",
+    "mssv": "22917648",
+    "ma_phong": "A1-302",
+    "ngay_bat_dau": "2026-04-28",
+    "ngay_ket_thuc": "2027-01-23",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0014",
+    "mssv": "25364296",
+    "ma_phong": "B1-102",
+    "ngay_bat_dau": "2026-06-14",
+    "ngay_ket_thuc": "2026-12-11",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0015",
+    "mssv": "25802287",
+    "ma_phong": "A1-203",
+    "ngay_bat_dau": "2026-07-11",
+    "ngay_ket_thuc": "2027-01-07",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0016",
+    "mssv": "24847184",
+    "ma_phong": "B1-102",
+    "ngay_bat_dau": "2026-09-12",
+    "ngay_ket_thuc": "2027-06-09",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0017",
+    "mssv": "23697515",
+    "ma_phong": "A1-103",
+    "ngay_bat_dau": "2026-06-03",
+    "ngay_ket_thuc": "2027-06-03",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0018",
+    "mssv": "22885310",
+    "ma_phong": "A1-301",
+    "ngay_bat_dau": "2026-09-03",
+    "ngay_ket_thuc": "2027-09-03",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0019",
+    "mssv": "25918149",
+    "ma_phong": "A1-102",
+    "ngay_bat_dau": "2026-08-11",
+    "ngay_ket_thuc": "2027-08-11",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0020",
+    "mssv": "25915751",
+    "ma_phong": "B1-302",
+    "ngay_bat_dau": "2026-07-03",
+    "ngay_ket_thuc": "2027-07-03",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0021",
+    "mssv": "23549826",
+    "ma_phong": "B1-103",
+    "ngay_bat_dau": "2026-08-28",
+    "ngay_ket_thuc": "2027-02-24",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0022",
+    "mssv": "24581104",
+    "ma_phong": "A1-203",
+    "ngay_bat_dau": "2026-07-30",
+    "ngay_ket_thuc": "2027-01-26",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0023",
+    "mssv": "23650210",
+    "ma_phong": "A1-302",
+    "ngay_bat_dau": "2026-06-01",
+    "ngay_ket_thuc": "2026-11-28",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0024",
+    "mssv": "24177925",
+    "ma_phong": "A1-303",
+    "ngay_bat_dau": "2026-06-12",
+    "ngay_ket_thuc": "2026-12-09",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0025",
+    "mssv": "24686071",
+    "ma_phong": "B1-102",
+    "ngay_bat_dau": "2026-09-23",
+    "ngay_ket_thuc": "2027-09-23",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0026",
+    "mssv": "23372745",
+    "ma_phong": "B1-302",
+    "ngay_bat_dau": "2026-06-12",
+    "ngay_ket_thuc": "2026-12-09",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0027",
+    "mssv": "23874952",
+    "ma_phong": "A1-302",
+    "ngay_bat_dau": "2026-05-24",
+    "ngay_ket_thuc": "2026-11-20",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0028",
+    "mssv": "22504995",
+    "ma_phong": "B1-302",
+    "ngay_bat_dau": "2026-05-30",
+    "ngay_ket_thuc": "2027-02-24",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0029",
+    "mssv": "25261249",
+    "ma_phong": "B1-102",
+    "ngay_bat_dau": "2026-09-16",
+    "ngay_ket_thuc": "2027-06-13",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0030",
+    "mssv": "24725950",
+    "ma_phong": "B1-103",
+    "ngay_bat_dau": "2026-06-11",
+    "ngay_ket_thuc": "2027-06-11",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0031",
+    "mssv": "23923560",
+    "ma_phong": "B1-102",
+    "ngay_bat_dau": "2026-07-25",
+    "ngay_ket_thuc": "2027-07-25",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0032",
+    "mssv": "24779000",
+    "ma_phong": "A1-303",
+    "ngay_bat_dau": "2026-05-17",
+    "ngay_ket_thuc": "2026-11-13",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0033",
+    "mssv": "22631236",
+    "ma_phong": "B1-202",
+    "ngay_bat_dau": "2026-09-01",
+    "ngay_ket_thuc": "2027-05-29",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0034",
+    "mssv": "24777665",
+    "ma_phong": "B1-103",
+    "ngay_bat_dau": "2026-09-26",
+    "ngay_ket_thuc": "2027-03-25",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0035",
+    "mssv": "22299232",
+    "ma_phong": "B1-203",
+    "ngay_bat_dau": "2026-04-26",
+    "ngay_ket_thuc": "2027-01-21",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0036",
+    "mssv": "24928546",
+    "ma_phong": "A1-202",
+    "ngay_bat_dau": "2026-06-09",
+    "ngay_ket_thuc": "2026-12-06",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0037",
+    "mssv": "22676438",
+    "ma_phong": "A1-201",
+    "ngay_bat_dau": "2026-06-27",
+    "ngay_ket_thuc": "2026-12-24",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0038",
+    "mssv": "23674046",
+    "ma_phong": "A1-301",
+    "ngay_bat_dau": "2026-04-19",
+    "ngay_ket_thuc": "2026-10-16",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0039",
+    "mssv": "22435580",
+    "ma_phong": "B1-203",
+    "ngay_bat_dau": "2026-04-23",
+    "ngay_ket_thuc": "2027-01-18",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0040",
+    "mssv": "23839787",
+    "ma_phong": "B1-201",
+    "ngay_bat_dau": "2026-06-11",
+    "ngay_ket_thuc": "2027-06-11",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0041",
+    "mssv": "24417350",
+    "ma_phong": "B1-302",
+    "ngay_bat_dau": "2026-05-03",
+    "ngay_ket_thuc": "2027-01-28",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  },
+  {
+    "ma": "CT0042",
+    "mssv": "22655260",
+    "ma_phong": "A1-201",
+    "ngay_bat_dau": "2026-04-27",
+    "ngay_ket_thuc": "2027-04-27",
+    "tien_coc": 500000,
+    "trang_thai": "Hiệu lực"
+  }
+]

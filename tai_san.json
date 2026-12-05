@@ -1,0 +1,882 @@
+[
+  {
+    "ma": "TS0001",
+    "ma_phong": "A1-101",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-09-21",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0002",
+    "ma_phong": "A1-101",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-03-29",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0003",
+    "ma_phong": "A1-101",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-06-15",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0004",
+    "ma_phong": "A1-101",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-07-02",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0005",
+    "ma_phong": "A1-102",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Đang sửa",
+    "ngay_nhap": "2024-10-01",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0006",
+    "ma_phong": "A1-102",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-09-10",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0007",
+    "ma_phong": "A1-102",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-08-13",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0008",
+    "ma_phong": "A1-102",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-12-02",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0009",
+    "ma_phong": "A1-103",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-02-26",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0010",
+    "ma_phong": "A1-103",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Hỏng",
+    "ngay_nhap": "2025-10-28",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0011",
+    "ma_phong": "A1-103",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-02-23",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0012",
+    "ma_phong": "A1-103",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-12-17",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0013",
+    "ma_phong": "A1-103",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-11-26",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0014",
+    "ma_phong": "A1-103",
+    "ten_tai_san": "Tủ lạnh nhỏ",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-05-07",
+    "don_gia": 3200000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0015",
+    "ma_phong": "A1-201",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-01-18",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0016",
+    "ma_phong": "A1-201",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-06-15",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0017",
+    "ma_phong": "A1-201",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-02-12",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0018",
+    "ma_phong": "A1-201",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Hỏng",
+    "ngay_nhap": "2025-06-07",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0019",
+    "ma_phong": "A1-201",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-12-30",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0020",
+    "ma_phong": "A1-201",
+    "ten_tai_san": "Tủ lạnh nhỏ",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-06-01",
+    "don_gia": 3200000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0021",
+    "ma_phong": "A1-202",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-09-25",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0022",
+    "ma_phong": "A1-202",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-05-14",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0023",
+    "ma_phong": "A1-202",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-06-29",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0024",
+    "ma_phong": "A1-202",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-12-26",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0025",
+    "ma_phong": "A1-203",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-10-15",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0026",
+    "ma_phong": "A1-203",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-05-02",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0027",
+    "ma_phong": "A1-203",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-07-10",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0028",
+    "ma_phong": "A1-203",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-03-31",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0029",
+    "ma_phong": "A1-301",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-08-20",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0030",
+    "ma_phong": "A1-301",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-11-17",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0031",
+    "ma_phong": "A1-301",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-01-28",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0032",
+    "ma_phong": "A1-301",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-04-16",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0033",
+    "ma_phong": "A1-302",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-09-07",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0034",
+    "ma_phong": "A1-302",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-07-15",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0035",
+    "ma_phong": "A1-302",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-10-11",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0036",
+    "ma_phong": "A1-302",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-02-13",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0037",
+    "ma_phong": "A1-303",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-01-09",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0038",
+    "ma_phong": "A1-303",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-03-11",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0039",
+    "ma_phong": "A1-303",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-05-03",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0040",
+    "ma_phong": "A1-303",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-07-28",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0041",
+    "ma_phong": "A1-303",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-11-03",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0042",
+    "ma_phong": "B1-101",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-12-03",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0043",
+    "ma_phong": "B1-101",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-06-10",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0044",
+    "ma_phong": "B1-101",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-11-28",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0045",
+    "ma_phong": "B1-101",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-07-27",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0046",
+    "ma_phong": "B1-101",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-06-10",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0047",
+    "ma_phong": "B1-101",
+    "ten_tai_san": "Tủ lạnh nhỏ",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-08-26",
+    "don_gia": 3200000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0048",
+    "ma_phong": "B1-102",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-03-23",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0049",
+    "ma_phong": "B1-102",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-10-08",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0050",
+    "ma_phong": "B1-102",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-10-07",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0051",
+    "ma_phong": "B1-102",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-06-12",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0052",
+    "ma_phong": "B1-102",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-09-10",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0053",
+    "ma_phong": "B1-103",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-05-28",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0054",
+    "ma_phong": "B1-103",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-01-15",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0055",
+    "ma_phong": "B1-103",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-01-10",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0056",
+    "ma_phong": "B1-103",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-09-08",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0057",
+    "ma_phong": "B1-103",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-03-13",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0058",
+    "ma_phong": "B1-103",
+    "ten_tai_san": "Tủ lạnh nhỏ",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-08-24",
+    "don_gia": 3200000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0059",
+    "ma_phong": "B1-201",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-07-29",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0060",
+    "ma_phong": "B1-201",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-11-16",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0061",
+    "ma_phong": "B1-201",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-05-12",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0062",
+    "ma_phong": "B1-201",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Đang sửa",
+    "ngay_nhap": "2025-07-31",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0063",
+    "ma_phong": "B1-201",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-04-28",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0064",
+    "ma_phong": "B1-202",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-09-14",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0065",
+    "ma_phong": "B1-202",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-09-22",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0066",
+    "ma_phong": "B1-202",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-10-03",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0067",
+    "ma_phong": "B1-202",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-08-14",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0068",
+    "ma_phong": "B1-202",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Hỏng",
+    "ngay_nhap": "2024-07-03",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0069",
+    "ma_phong": "B1-203",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-12-22",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0070",
+    "ma_phong": "B1-203",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-06-25",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0071",
+    "ma_phong": "B1-203",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-06-08",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0072",
+    "ma_phong": "B1-203",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-06-25",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0073",
+    "ma_phong": "B1-203",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-12-12",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0074",
+    "ma_phong": "B1-203",
+    "ten_tai_san": "Tủ lạnh nhỏ",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-01-23",
+    "don_gia": 3200000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0075",
+    "ma_phong": "B1-301",
+    "ten_tai_san": "Giường",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-10-11",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0076",
+    "ma_phong": "B1-301",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 4,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-05-15",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0077",
+    "ma_phong": "B1-301",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-11-30",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0078",
+    "ma_phong": "B1-301",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-06-19",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0079",
+    "ma_phong": "B1-301",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2026-02-04",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0080",
+    "ma_phong": "B1-302",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-11-20",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0081",
+    "ma_phong": "B1-302",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-05-03",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0082",
+    "ma_phong": "B1-302",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-05-11",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0083",
+    "ma_phong": "B1-302",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Hỏng",
+    "ngay_nhap": "2025-07-04",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0084",
+    "ma_phong": "B1-302",
+    "ten_tai_san": "Điều hòa",
+    "so_luong": 1,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-06-29",
+    "don_gia": 9000000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0085",
+    "ma_phong": "B1-303",
+    "ten_tai_san": "Giường",
+    "so_luong": 6,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2025-06-15",
+    "don_gia": 850000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0086",
+    "ma_phong": "B1-303",
+    "ten_tai_san": "Tủ đồ",
+    "so_luong": 6,
+    "tinh_trang": "Hỏng",
+    "ngay_nhap": "2024-08-30",
+    "don_gia": 600000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0087",
+    "ma_phong": "B1-303",
+    "ten_tai_san": "Bàn học",
+    "so_luong": 3,
+    "tinh_trang": "Hỏng",
+    "ngay_nhap": "2024-11-25",
+    "don_gia": 450000,
+    "ghi_chu": ""
+  },
+  {
+    "ma": "TS0088",
+    "ma_phong": "B1-303",
+    "ten_tai_san": "Quạt trần",
+    "so_luong": 2,
+    "tinh_trang": "Tốt",
+    "ngay_nhap": "2024-10-18",
+    "don_gia": 350000,
+    "ghi_chu": ""
+  }
+]

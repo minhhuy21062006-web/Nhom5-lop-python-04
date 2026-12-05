@@ -1,0 +1,38 @@
+[
+  {
+    "ten_dang_nhap": "admin",
+    "muoi": "8007f3dce07e215b75fd33b0288a4850",
+    "mat_khau_bam": "c17cbdf6f7071200e2df69e753820bc51db443e5519049b45fa22e74423afe62",
+    "vai_tro": "admin",
+    "ho_ten": "Quản trị viên",
+    "mssv": "",
+    "ngay_tao": "2026-10-18 12:08"
+  },
+  {
+    "ten_dang_nhap": "sv_demo1",
+    "muoi": "b3d7d6b12bce566f97362561557f64c4",
+    "mat_khau_bam": "4355b14922bbf0fa92249b26d39f6c57189655749e0e99f5318787f5cff515a9",
+    "vai_tro": "user",
+    "ho_ten": "Đỗ Thị Vy",
+    "mssv": "23812954",
+    "ngay_tao": "2026-10-18 12:08"
+  },
+  {
+    "ten_dang_nhap": "sv_demo2",
+    "muoi": "a24c2a949928b4642f0315d713572f5c",
+    "mat_khau_bam": "dd7d9cdef35d4905ff8498aed3813ca33839a65e406febc13227397ef6d99560",
+    "vai_tro": "user",
+    "ho_ten": "Hoàng Phương Giang",
+    "mssv": "24386926",
+    "ngay_tao": "2026-10-18 12:08"
+  },
+  {
+    "ten_dang_nhap": "sv_demo3",
+    "muoi": "4b602522a49cb39aa2f4c05204e7a87a",
+    "mat_khau_bam": "6073454a484ad3d1d384104dfd3425fcfce7b8c7e441a8eea30a157e3c3a2058",
+    "vai_tro": "user",
+    "ho_ten": "Dương Thu My",
+    "mssv": "22781797",
+    "ngay_tao": "2026-10-18 12:08"
+  }
+]

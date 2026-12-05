@@ -1,0 +1,14 @@
+[
+  {
+    "ma": "A1",
+    "ten_goi": "Tòa A1 - Nam",
+    "gioi_tinh": "Nam",
+    "so_tang": 3
+  },
+  {
+    "ma": "B1",
+    "ten_goi": "Tòa B1 - Nữ",
+    "gioi_tinh": "Nữ",
+    "so_tang": 3
+  }
+]
